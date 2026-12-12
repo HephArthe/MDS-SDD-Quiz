@@ -1,0 +1,23 @@
+// answer = índice (0–3) da opção correta
+export const questions = [
+  { id: 1, text: 'O que significa HTML?', options: ['HyperText Markup Language', 'High Transfer Markup Logic', 'HyperTool Multi Language', 'Home Text Markup Level'], answer: 0 },
+  { id: 2, text: 'Qual destas linguagens corre nativamente no browser?', options: ['Python', 'JavaScript', 'Java', 'C#'], answer: 1 },
+  { id: 3, text: 'Que comando do Git guarda alterações no histórico local?', options: ['git push', 'git clone', 'git commit', 'git fetch'], answer: 2 },
+  { id: 4, text: 'O que faz o CSS?', options: ['Guarda dados', 'Define a estrutura da página', 'Corre código no servidor', 'Define o aspeto da página'], answer: 3 },
+  { id: 5, text: 'Qual é o código HTTP de "página não encontrada"?', options: ['404', '200', '500', '301'], answer: 0 },
+  { id: 6, text: 'O que é uma variável?', options: ['Um erro de sintaxe', 'Um nome que guarda um valor', 'Um tipo de ciclo', 'Uma biblioteca externa'], answer: 1 },
+  { id: 7, text: 'Qual destes é um sistema de controlo de versões?', options: ['Docker', 'Linux', 'Git', 'Chrome'], answer: 2 },
+  { id: 8, text: 'Em React, o que é um componente?', options: ['Uma base de dados', 'Um servidor', 'Um ficheiro CSS', 'Uma peça reutilizável de interface'], answer: 3 },
+  { id: 9, text: 'Que símbolo é usado em JavaScript para comparar valor e tipo?', options: ['===', '=', '==', '=>'], answer: 0 },
+  { id: 10, text: 'O que significa API?', options: ['Aplicação Padrão Interna', 'Interface de Programação de Aplicações', 'Acesso Privado à Internet', 'Algoritmo de Processamento Inteligente'], answer: 1 },
+  { id: 11, text: 'Qual destas estruturas guarda uma lista ordenada de valores?', options: ['Objeto', 'Booleano', 'Array', 'Função'], answer: 2 },
+  { id: 12, text: 'O que faz o comando "npm install"?', options: ['Apaga o projeto', 'Corre os testes', 'Cria um commit', 'Instala as dependências do projeto'], answer: 3 },
+  { id: 13, text: 'Qual é o resultado de 2 + "2" em JavaScript?', options: ['"22"', '4', 'NaN', 'Erro'], answer: 0 },
+  { id: 14, text: 'Para que serve um teste automático?', options: ['Tornar o código mais lento', 'Verificar que o código faz o esperado', 'Substituir a documentação', 'Esconder erros'], answer: 1 },
+  { id: 15, text: 'Qual destas é uma base de dados relacional?', options: ['Redis', 'MongoDB', 'PostgreSQL', 'Elasticsearch'], answer: 2 },
+  { id: 16, text: 'O que representa o protocolo HTTPS a mais que o HTTP?', options: ['Maior velocidade', 'Mais cores', 'Menos pedidos', 'Ligação cifrada'], answer: 3 },
+  { id: 17, text: 'Em HTML, qual a etiqueta para uma ligação?', options: ['<a>', '<p>', '<div>', '<img>'], answer: 0 },
+  { id: 18, text: 'O que significa "responsivo" num site?', options: ['Responde a emails', 'Adapta-se a diferentes tamanhos de ecrã', 'Carrega sem internet', 'Tem muitas animações'], answer: 1 },
+  { id: 19, text: 'Qual destas é uma linguagem de consulta a bases de dados?', options: ['HTML', 'CSS', 'SQL', 'JSON'], answer: 2 },
+  { id: 20, text: 'O que é um bug?', options: ['Uma funcionalidade nova', 'Um tipo de servidor', 'Um comando do terminal', 'Um erro no comportamento do programa'], answer: 3 },
+]
